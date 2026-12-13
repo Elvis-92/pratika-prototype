@@ -449,7 +449,7 @@ select:focus-visible {
   .screen-title { font-size: 14px; }
   .detail-layout { gap: 17px; }
   .detail-content { order: 0; }
-  .detail-art { min-height: 232px; }
+  .detail-art { min-height: 232px; order: -1; }
   .detail-content h1 { margin: 12px 0 9px; font-size: 29px; }
   .detail-description { font-size: 13px; }
   .detail-info { gap: 14px; margin-top: 17px; padding: 17px; }
