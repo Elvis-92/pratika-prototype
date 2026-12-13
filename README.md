@@ -1,6 +1,3 @@
-Failed to create stream fd: Operation not permitted
-Failed to create stream fd: Operation not permitted
-Failed to create stream fd: Operation not permitted
 # Pratika — prototype cliquable
 
 **Choisissez. Réservez. Faites.**
