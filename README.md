@@ -11,7 +11,7 @@ Prototype web statique pour recueillir les retours de participants et d’organi
 
 ## Ouvrir la démo
 
-La démo est publiée avec GitHub Pages. Elle n’a pas de base de données ni de compte : les changements restent en mémoire et disparaissent au rechargement.
+La démo est publiée avec GitHub Pages : [ouvrir Pratika](https://elvis-92.github.io/pratika-prototype/). Elle n’a pas de base de données ni de compte : les changements restent en mémoire et disparaissent au rechargement.
 
 ## Limites de la maquette
 
